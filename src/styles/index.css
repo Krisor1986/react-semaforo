@@ -9,25 +9,50 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
-html,
-body,
-#root {
-    margin: 0;
-    min-height: 100vh;
-    background-color: #000;
-}
-
-.counter-box{
-    color: white;
-    width: 70px;
-    height: 90px;
-    background-color: #222;
+.traffic-light {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
+}
+
+.pole {
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 80px;
+}
+
+.light-box {
+    background-color: black;
     border-radius: 10px;
-    font-size: 2.8rem;
-    font-weight: 700;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.light {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
 
 }
+
+.red{
+    background-color: red;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.green{
+    background-color: green;
+}
+
+.selected{
+    box-shadow: 0 0 30px 10px white;
+}
+

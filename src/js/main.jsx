@@ -9,20 +9,15 @@ import "bootstrap"
 import '../styles/index.css'
 
 // components
-import Home from './components/Home';
+
+import TrafficLight from './components/TrafficLight';
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'))
-let counter = 0
 
-setInterval(() => {
-  console.log(counter)
-  root.render(
-    <React.StrictMode>
-      <Home seconds={counter} />
-    </React.StrictMode>
-  )
-  counter++
-}, 1000)
-
+root.render(
+  <React.StrictMode>
+    <TrafficLight />
+  </React.StrictMode>
+);
 
